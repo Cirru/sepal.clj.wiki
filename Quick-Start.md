@@ -2,7 +2,7 @@ Actually we need [lein-cirru-sepal][plugin], a plugin, to help compiling Sepal.c
 
 [plugin]: https://github.com/Cirru/lein-cirru-sepal
 
-First, create project with `lein new demo`, use you own project name, I use `demo` for example, then add `lein-cirru-sepal` as plugin, notice its spell:
+First, create project with `lein new demo`, use you own project name, I use `demo` for example, then add `lein-cirru-sepal` as plugin, notice its spelling:
 
 ```clojure
 :plugins [[cirru/lein-sepal "0.0.11"]]
@@ -14,14 +14,14 @@ We need to configure plugin so it recognizes our special folder. Make sure it co
 :cirru-sepal {:paths ["cirru-src"]}
 ```
 
-Now let's create a file in Cirru, the file structure is supposed to be the same as `src/` folder:
+Now let's create a file in Cirru, the file structure is supposed to be the same as `src/` folder. Notice `core.clj.cirru`, it's a bit long, you may use `core.cljs.cirru` if you want it to generate `core.cljs`:
 
 ```bash
 mkdir -p cirru-src/demo/
 touch cirru-src/demo/core.clj.cirru
 ```
 
-Here's a short example how I will write about `code.clj.cirru`:
+Here's a short example how I will write about `code.clj.cirru`. You can already see the difference, it's indentation based-synax. `[]` here is a shorthand for writing vectors:
 
 ```cirru
 ns demo.core
@@ -38,7 +38,9 @@ So let's compile it:
 lein cirru-sepal
 ```
 
-And there's watching mode to listen file changes and compile:
+The you will find code generated at `src/demo/core.clj`, in which `cirru-` and `.cirru` are removed from the path.
+
+There's a watching mode to listen file changes and compile:
 
 ```bash
 lein cirru-sepal watch
