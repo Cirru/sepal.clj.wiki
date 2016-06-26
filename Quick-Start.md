@@ -1,3 +1,10 @@
+This project is old, I've been using Boot for long and suggested way of using Cirru Sepal is combining it with there tool:
+
+* Boot plugin https://github.com/Cirru/boot-cirru-sepal
+* Cirru Editor https://github.com/Cirru/cirru-light-editor/wiki/Start-using-Cirru-Editor
+
+----
+
 Actually we need [lein-cirru-sepal][plugin], a plugin, to help compiling Sepal.clj code into Clojure. Here are the steps:
 
 [plugin]: https://github.com/Cirru/lein-cirru-sepal
