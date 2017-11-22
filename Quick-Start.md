@@ -1,3 +1,7 @@
+> This page is outdated, AGAIN. Latest solution is https://github.com/Cirru/cumulo-editor
+
+----
+
 This project is old, I've been using Boot for long and suggested way of using Cirru Sepal is combining it with there tool:
 
 * Boot plugin https://github.com/Cirru/boot-cirru-sepal
